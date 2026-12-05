@@ -1,0 +1,8 @@
+﻿User-agent: *
+Allow: /
+Disallow: /*?sent=
+Disallow: /*?v=
+Disallow: /404.html
+
+Host: audit.dvauma.ru
+Sitemap: https://auditdigital.ru/sitemap.xml
