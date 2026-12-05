@@ -4,5 +4,5 @@ Disallow: /*?sent=
 Disallow: /*?v=
 Disallow: /404.html
 
-Host: audit.dvauma.ru
+Host: auditdigital.ru
 Sitemap: https://auditdigital.ru/sitemap.xml
