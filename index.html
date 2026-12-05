@@ -1559,6 +1559,26 @@ body{background:#f8f4ea!important}
 .logo b{font-size:24px!important;font-weight:800!important;letter-spacing:.02em!important;line-height:1!important;color:#fffaf0!important;text-align:center!important;display:block!important;white-space:nowrap!important}
 .header__in{min-height:82px!important}
 @media(max-width:700px){.logo__mark{width:40px!important;height:40px!important;flex:0 0 40px!important}.logo b{font-size:19px!important}.logo__audit{font-size:8.5px!important;letter-spacing:.22em!important}}
+
+/* ===== НОВЫЙ ЛОГОТИП «АУДИТ ЦИФРОВОЙ» ===== */
+.logo{gap:10px!important}
+.logo__mark{width:50px!important;height:50px!important;flex:0 0 50px!important;display:flex!important;align-items:center!important;justify-content:center!important;background:none!important;filter:drop-shadow(0 4px 12px rgba(201,162,39,.25))!important}
+.logo__mark::before,.logo__mark::after{display:none!important}
+.logo__mark svg{display:block;width:100%;height:100%}
+.logo__text{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important}
+.logo__word{font-family:'Playfair Display',Georgia,serif!important;font-size:20px!important;line-height:1.12!important;font-weight:700!important;letter-spacing:.10em!important;text-transform:uppercase!important;color:#f8f2e3!important;display:block!important;text-align:center!important;white-space:nowrap!important}
+.header__in{min-height:86px!important}
+/* ===== МЕНЮ ВДВОЕ МЕНЬШЕ ===== */
+.header .nav{gap:12px!important;margin-left:14px!important}
+.header .nav a{font-size:10px!important;letter-spacing:.02em!important;font-weight:700!important;padding:6px 0!important}
+@media(max-width:1360px){.header .nav{gap:9px!important}.header .nav a{font-size:9.5px!important}}
+@media(max-width:1280px){.header .nav a{font-size:9px!important}}
+@media(max-width:1180px){.header .nav.is-open a{font-size:16px!important;padding:12px 0!important}}
+@media(max-width:700px){.logo__mark{width:42px!important;height:42px!important;flex:0 0 42px!important}.logo__word{font-size:16px!important}}
+
+/* ===== ФУТЕР: НОВЫЙ ЗНАК РЯДОМ С ТЕКСТОМ ===== */
+.footer .logo__mark{position:static!important;left:auto!important;top:auto!important;transform:none!important;margin:0!important}
+.footer .logo__text{align-items:center!important}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -1697,8 +1717,7 @@ body{background:#f8f4ea!important}
 <header class="header" id="header">
   <div class="wrap header__in">
     <a href="#top" class="logo" aria-label="Аудит цифровой">
-      <span class="logo__mark"></span>
-      <span><span class="logo__audit">АУДИТ</span><b>ЦИФРОВОЙ</b></span>
+      <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="50" height="50" fill="none"><path d="M32 3 58 17v30L32 61 6 47V17Z" stroke="#e7cb84" stroke-width="2"/><path d="M32 11 50 21v22L32 53 14 43V21Z" stroke="#e7cb84" stroke-opacity=".45"/><path d="M21 33l8 8 15-17" stroke="#f8f2e3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="8" r="1.8" fill="#e7cb84"/><circle cx="56" cy="18" r="1.5" fill="#e7cb84" opacity=".65"/><circle cx="56" cy="46" r="1.5" fill="#e7cb84" opacity=".65"/></svg></span><span class="logo__text"><b class="logo__word">АУДИТ</b><b class="logo__word">ЦИФРОВОЙ</b></span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Разделы сайта">
@@ -2386,8 +2405,7 @@ body{background:#f8f4ea!important}
 <footer class="footer">
   <div class="wrap">
     <a href="#top" class="logo" aria-label="Аудит цифровой">
-      <span class="logo__mark"></span>
-      <span><span class="logo__audit">АУДИТ</span><b>ЦИФРОВОЙ</b></span>
+      <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="50" height="50" fill="none"><path d="M32 3 58 17v30L32 61 6 47V17Z" stroke="#e7cb84" stroke-width="2"/><path d="M32 11 50 21v22L32 53 14 43V21Z" stroke="#e7cb84" stroke-opacity=".45"/><path d="M21 33l8 8 15-17" stroke="#f8f2e3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="8" r="1.8" fill="#e7cb84"/><circle cx="56" cy="18" r="1.5" fill="#e7cb84" opacity=".65"/><circle cx="56" cy="46" r="1.5" fill="#e7cb84" opacity=".65"/></svg></span><span class="logo__text"><b class="logo__word">АУДИТ</b><b class="logo__word">ЦИФРОВОЙ</b></span>
     </a>
     <a class="footer__phone" href="tel:+79162227717">8 916 222 77 17</a><a class="footer__cat" href="#services">Услуги</a>
     <nav class="footer__nav" aria-label="Разделы" style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin:14px auto 4px;max-width:760px;font-size:13px">
