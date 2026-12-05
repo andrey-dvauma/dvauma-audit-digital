@@ -1598,6 +1598,26 @@ body{background:#f8f4ea!important}
 .footer .logo__text{align-items:center!important;text-align:center!important;width:100%!important}
 .footer .logo__word{text-align:center!important;width:100%!important}
 .footer__phone{margin-top:10px!important}
+
+/* ===== ГРАНИЦЫ АУДИТА И ТАРИФЫ ===== */
+.scope-grid,.tariff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.scope-card{text-align:left;background:rgba(255,252,243,.78);border:1px solid rgba(142,111,30,.18);border-radius:22px;padding:26px 24px;box-shadow:0 14px 34px rgba(66,48,20,.07)}
+.scope-card h3{font-size:24px;margin:0 0 14px}
+.scope-card ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px;font-size:13px;color:var(--ink-soft)}
+.scope-card li{padding-left:18px;position:relative}
+.scope-card li:before{content:"✓";position:absolute;left:0;color:var(--gold-deep);font-weight:800}
+.scope-card--core{border-color:rgba(201,162,39,.42);background:linear-gradient(165deg,#fffdf7,#f7edda)}
+.scope-card--no{background:rgba(255,255,255,.45)}
+.scope-card--no li:before{content:"—";color:#a7987e}
+.tariff{display:flex;flex-direction:column;text-align:left;background:rgba(255,252,243,.82);border:1px solid rgba(142,111,30,.18);border-radius:22px;padding:28px 24px}
+.tariff--featured{background:linear-gradient(165deg,#211b12,#2b2215);border-color:rgba(231,203,132,.38);color:#f7edda}
+.tariff h3{font-size:25px;margin:0 0 8px}
+.tariff__price{font-family:var(--serif);font-size:27px;color:var(--gold-deep);margin-bottom:12px}
+.tariff--featured .tariff__price{color:var(--gold-soft)}
+.tariff p{font-size:13px;line-height:1.6;color:var(--muted);margin:0 0 20px}
+.tariff--featured p{color:rgba(247,237,218,.68)}
+.tariff .btn{margin-top:auto;width:100%;justify-content:center}
+@media(max-width:900px){.scope-grid,.tariff-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -1809,7 +1829,7 @@ body{background:#f8f4ea!important}
   <div class="wrap">
     
     <h1 style="font-size:clamp(30px,4.2vw,52px);line-height:1.1;white-space:normal">Аудит цифровой<br><em>покажу, где теряются клиенты</em></h1>
-    <p class="hero__sub">Проверю сайт, Telegram, заявки, автоматизацию и безопасность. За один день — отчёт, созвон и понятный план: <b class="hero__oneline">что исправить в первую очередь.</b></p>
+    <p class="hero__sub">Проверю каналы и CX, процессы, данные, маркетинг и готовность к ИИ. За один день — отчёт, созвон и понятный план: <b class="hero__oneline">что исправить в первую очередь.</b></p>
     <div class="hero__actions">
       <a class="btn btn--deep" href="#contact">Заказать аудит</a>
       <a class="btn btn--ghost" href="#report">Пример отчёта</a><a class="btn btn--ghost" href="#services">Услуги</a>
@@ -1829,7 +1849,7 @@ body{background:#f8f4ea!important}
       <div class="audit-anim__copy reveal">
         <div class="eyebrow" style="color:#e7cb84">Что проверяем</div>
         <h2>Смотрю, где <em>рвётся цепочка</em></h2>
-        <p>Сайт, Telegram, заявки, аналитика и безопасность — не по отдельности, а как одна система. Показываю слабое звено и что исправить первым.</p>
+        <p>Каналы, процессы, данные, маркетинг и ИИ — не по отдельности, а как одна система. Показываю слабое звено и что исправить первым.</p>
         <div class="scan-legend"><span><i class="dot dot--ok"></i> работает</span><span><i class="dot dot--warn"></i> требует внимания</span><span><i class="dot dot--bad"></i> теряет клиентов</span></div>
         <a class="btn btn--gold" href="#report">Как выглядит отчёт</a>
       </div>
@@ -1856,14 +1876,76 @@ body{background:#f8f4ea!important}
     <div class="head reveal">
       <div class="eyebrow">Главное</div>
       <h2>Аудит цифровой — <em>первый шаг</em></h2>
-      <p class="lead">Проверяю всю цепочку: сайт, Telegram, заявки, автоматизацию и безопасность. На выходе — отчёт, созвон и план, что делать в первую очередь.</p>
+      <p class="lead">Пять направлений: каналы и CX, процессы, данные, маркетинг и готовность к ИИ. Плюс базовый чек безопасности. На выходе — отчёт, созвон и план.</p>
     </div>
     <div class="grid reveal">
-      <div class="card"><h3>Сайт и заявки</h3><p>Структура, тексты, скорость, мобильная версия, формы и кнопки — где именно теряется клиент.</p></div>
-      <div class="card"><h3>Telegram и автоматизация</h3><p>Оформление, закреп, бот, ответы и ручная рутина, которую можно убрать.</p></div>
-      <div class="card"><h3>План действий</h3><p>Приоритеты: что исправить сначала, что потом и что можно не трогать.</p></div>
+      <div class="card"><h3>Цифровые каналы и CX</h3><p>Сайт, Telegram, маркетплейсы, формы, скорость, мобильная версия и удобство клиента.</p></div>
+      <div class="card"><h3>Процессы и CRM</h3><p>Заявки, CRM, документооборот, интеграции и узкие места, где теряется время.</p></div>
+      <div class="card"><h3>Данные</h3><p>Полнота, актуальность, сбор и хранение данных, базовые требования 152-ФЗ.</p></div>
+      <div class="card"><h3>Маркетинг и аналитика</h3><p>Воронка, источники заявок, Метрика, цели и корректность данных.</p></div>
+      <div class="card"><h3>Готовность к ИИ</h3><p>Качество данных, зрелость процессов и 2–3 сценария, где ИИ даст эффект.</p></div>
     </div>
     <p style="margin-top:26px"><a class="btn btn--deep" href="#report">Посмотреть пример отчёта</a></p>
+  </div>
+</section>
+
+<!-- ================= ГРАНИЦЫ АУДИТА ================= -->
+<section class="sec sec--alt" id="scope">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Границы аудита</div>
+      <h2>Что входит, что частично, <em>а что не берём</em></h2>
+      <p class="lead">Честные границы: пять направлений — ядро, пять — частично, пять — не входят. Так вы понимаете, что получите, а что нужно отдать профильным специалистам.</p>
+    </div>
+    <div class="scope-grid reveal">
+      <article class="scope-card scope-card--core">
+        <h3>Ядро · 5</h3>
+        <ul>
+          <li>Цифровые каналы и CX</li>
+          <li>Процессы и CRM</li>
+          <li>Данные и 152-ФЗ</li>
+          <li>Маркетинг и аналитика</li>
+          <li>Готовность к ИИ</li>
+        </ul>
+      </article>
+      <article class="scope-card">
+        <h3>Частично · 5</h3>
+        <ul>
+          <li>Информационная безопасность — базовый чек</li>
+          <li>IT-инфраструктура — облака и SaaS</li>
+          <li>Нормативное соответствие — базово</li>
+          <li>Цифровые компетенции — интервью</li>
+          <li>Эффективность инвестиций — при данных</li>
+        </ul>
+      </article>
+      <article class="scope-card scope-card--no">
+        <h3>Не берём · 5</h3>
+        <ul>
+          <li>Пентест</li>
+          <li>Аудит серверов и сетей</li>
+          <li>ERP-внедрение</li>
+          <li>Юридический GDPR/CCPA</li>
+          <li>HR-аудит культуры</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note" style="margin-top:22px">Глубокий пентест, инфраструктуру и право — с проверенными партнёрами. В аудит это не входит.</p>
+  </div>
+</section>
+
+<!-- ================= ТАРИФЫ АУДИТА ================= -->
+<section class="sec" id="audit-prices">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Тарифы</div>
+      <h2>Сколько стоит <em>аудит</em></h2>
+      <p class="lead">Экспресс — чтобы найти главное. Полный — чтобы разобрать всю цепочку. Расширенный — с партнёрами по ИБ и инфраструктуре.</p>
+    </div>
+    <div class="tariff-grid reveal">
+      <article class="tariff"><h3>Экспресс</h3><div class="tariff__price">4 900 ₽</div><p>Каналы, заявки, базовая аналитика, базовый ИБ-чек и 10 точек роста.</p><a class="btn btn--ghost" href="#contact">Заказать</a></article>
+      <article class="tariff tariff--featured"><h3>Полный</h3><div class="tariff__price">9 900 ₽</div><p>Всё ядро: каналы, процессы, данные, маркетинг, ИИ-готовность, базовый ИБ.</p><a class="btn btn--deep" href="#contact">Заказать</a></article>
+      <article class="tariff"><h3>Расширенный</h3><div class="tariff__price">от 19 900 ₽</div><p>Ядро + инфраструктура, безопасность, компетенции и ROI с партнёрами.</p><a class="btn btn--ghost" href="#contact">Обсудить</a></article>
+    </div>
   </div>
 </section>
 
@@ -1981,11 +2063,12 @@ body{background:#f8f4ea!important}
       <h2>Частые вопросы <em>об аудите</em></h2>
     </div>
     <div class="faq reveal">
-      <details class="faq__item"><summary>Что входит в аудит?</summary><p>Сайт, заявки, Telegram, автоматизация, безопасность и базовые SEO-настройки. На выходе — отчёт, созвон и план действий.</p></details>
+      <details class="faq__item"><summary>Что входит в аудит?</summary><p>Ядро: каналы и CX, процессы и CRM, данные, маркетинг и аналитика, готовность к ИИ. Плюс базовый чек безопасности. На выходе — отчёт, созвон и план.</p></details>
       <details class="faq__item"><summary>Сколько стоит?</summary><p>Экспресс — 4 900 ₽, полный — 9 900 ₽. Стоимость аудита зачту во внедрение.</p></details>
       <details class="faq__item"><summary>Сколько времени занимает?</summary><p>Обычно 1 рабочий день после получения доступов. Полный аудит — до 2 дней.</p></details>
       <details class="faq__item"><summary>Вы гарантируете заявки?</summary><p>Нет. Аудит показывает причины и точки роста, но результат зависит от внедрения. Гарантий позиций и заявок не даём.</p></details>
-      <details class="faq__item"><summary>Можно заказать только аудит?</summary><p>Да. Дальше решаете сами: исправлять самостоятельно или заказать внедрение у нас.</p></details>
+      <details class="faq__item"><summary>Что не входит в аудит?</summary><p>Пентест, аудит серверов и сетей, ERP-внедрение, юридический GDPR/CCPA и HR-аудит культуры. Это делают профильные партнёры.</p></details>
+<details class="faq__item"><summary>Можно заказать только аудит?</summary><p>Да. Дальше решаете сами: исправлять самостоятельно или заказать внедрение у нас.</p></details>
     </div>
   </div>
 </section>
